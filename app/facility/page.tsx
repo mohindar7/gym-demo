@@ -304,6 +304,50 @@ export default function Facility() {
 
       </section>
 
+      {/* Google Map Section */}
+      <section className="max-w-[1200px] mx-auto px-container-margin mt-section-gap reveal-element">
+        <div className="border-l-4 border-primary pl-6 space-y-2 text-left mb-10">
+          <span className="text-primary font-label-bold tracking-widest uppercase text-xs">Find Us</span>
+          <h2 className="font-display text-3xl font-extrabold uppercase text-white">Our Location</h2>
+          <p className="text-on-surface-variant text-sm">888 Performance Blvd, District X — Silicon Valley, CA 94043</p>
+        </div>
+
+        <div className="relative rounded-[24px] overflow-hidden border border-white/08 shadow-[0_0_48px_rgba(207,255,0,0.08)]" style={{ height: "480px" }}>
+          {/* Pear lime top accent bar */}
+          <div className="absolute top-0 left-0 right-0 h-1 bg-primary z-10" />
+
+          <iframe
+            title="Onyx Athletics Location"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3168.639490355542!2d-122.08624918469227!3d37.42199997982437!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x808fba02425dad8f%3A0x6c296c66619367e0!2sGoogleplex!5e0!3m2!1sen!2sus!4v1686000000000!5m2!1sen!2sus"
+            width="100%"
+            height="100%"
+            style={{ border: 0, filter: "invert(90%) hue-rotate(175deg) saturate(0.6) brightness(0.85)" }}
+            allowFullScreen
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
+          />
+
+          {/* Overlay pin card */}
+          <div className="absolute bottom-6 left-6 glass-card px-6 py-4 flex items-center gap-4 z-10 border border-primary/30 shadow-[0_0_24px_rgba(207,255,0,0.12)]">
+            <div className="w-10 h-10 rounded-full bg-primary flex items-center justify-center flex-shrink-0">
+              <MapPin className="w-5 h-5 text-black" />
+            </div>
+            <div>
+              <p className="font-display font-bold text-white text-sm uppercase tracking-wider">Onyx Athletics</p>
+              <p className="text-on-surface-variant text-xs mt-0.5">888 Performance Blvd, Silicon Valley</p>
+            </div>
+            <a
+              href="https://maps.google.com/?q=Googleplex,Mountain+View,CA"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="ml-4 bg-primary text-black font-label-bold text-[10px] uppercase tracking-widest px-4 py-2 rounded-[16px] hover:brightness-110 transition-all btn-morph whitespace-nowrap"
+            >
+              Get Directions
+            </a>
+          </div>
+        </div>
+      </section>
+
       {/* Confirmation Modal */}
       <div
         className={`modal-overlay ${isModalOpen ? "open" : ""}`}

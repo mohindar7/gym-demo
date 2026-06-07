@@ -10,6 +10,23 @@ const nextConfig = {
       },
     ],
   },
+  async headers() {
+    return [
+      {
+        source: '/(.*)',
+        headers: [
+          {
+            key: 'X-Frame-Options',
+            value: 'SAMEORIGIN',
+          },
+          {
+            key: 'Content-Security-Policy',
+            value: "frame-src 'self' https://www.google.com https://maps.google.com;",
+          },
+        ],
+      },
+    ];
+  },
 };
 
 export default nextConfig;
